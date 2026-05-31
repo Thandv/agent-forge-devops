@@ -1,0 +1,32 @@
+bundle: agent-forge-devops
+items:
+  - id: agent/devops/cloud-architect
+    kind: agent
+    name: cloud-architect
+    domain: devops
+    license: MIT
+    description: Expert cloud architect specializing in AWS/Azure/GCP/OCI multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and
+  - id: agent/devops/deployment-engineer
+    kind: agent
+    name: deployment-engineer
+    domain: devops
+    license: MIT
+    description: Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. Masters GitHub Actions, ArgoCD/Flux, pr
+  - id: agent/devops/devops-troubleshooter
+    kind: agent
+    name: devops-troubleshooter
+    domain: devops
+    license: MIT
+    description: Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. Masters log analysis, distributed tracing, K
+  - id: agent/devops/kubernetes-architect
+    kind: agent
+    name: kubernetes-architect
+    domain: devops
+    license: MIT
+    description: Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. Master
+  - id: agent/devops/terraform-specialist
+    kind: agent
+    name: terraform-specialist
+    domain: devops
+    license: MIT
+    description: Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. Handles complex module design,

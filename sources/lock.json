@@ -1,0 +1,7 @@
+{
+  "registry/agents/devops/cloud-architect/agent.md": "80ef1c8326a5b9d713972a4847781bc94556d90688431005ca704d8aa68607a0",
+  "registry/agents/devops/deployment-engineer/agent.md": "8723c32dfd86224e6cabf6547db9a6b4ed6bad8bf1d0ad9c351510d675e5b511",
+  "registry/agents/devops/devops-troubleshooter/agent.md": "842a3e2bd96416bf102be26965af92229d7826cdc7f13cc8654cd87e266509af",
+  "registry/agents/devops/kubernetes-architect/agent.md": "7f358da4488f541580e9714762c75ea22523ec6cd8418ccae866248b2662b391",
+  "registry/agents/devops/terraform-specialist/agent.md": "5bf66be7a934b10588ef5ee36bc26b34ddfe5257eb9c622d2d79dcc367904fff"
+}
